@@ -1,0 +1,11 @@
+{
+  "cash": 0,
+  "holdings": {
+    "MSFT": { "shares": 0, "costBasis": 0 },
+    "META": { "shares": 0, "costBasis": 0 },
+    "ADBE": { "shares": 0, "costBasis": 0 },
+    "MELI": { "shares": 0, "costBasis": 0 },
+    "NU": { "shares": 0, "costBasis": 0 }
+  },
+  "lastPriceUpdate": null
+}

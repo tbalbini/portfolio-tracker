@@ -1,0 +1,57 @@
+{
+  "tickers": [
+    {
+      "symbol": "MSFT",
+      "targetWeight": 0.27,
+      "maxWeight": 0.30,
+      "role": "Ancla de calidad / IA / cloud",
+      "thesisStatus": "active"
+    },
+    {
+      "symbol": "META",
+      "targetWeight": 0.22,
+      "maxWeight": 0.30,
+      "role": "Ads + IA + cash flow",
+      "thesisStatus": "active"
+    },
+    {
+      "symbol": "ADBE",
+      "targetWeight": 0.18,
+      "maxWeight": 0.22,
+      "role": "Deep value / re-rating",
+      "thesisStatus": "active"
+    },
+    {
+      "symbol": "MELI",
+      "targetWeight": 0.17,
+      "maxWeight": 0.30,
+      "role": "Growth LatAm compounder",
+      "thesisStatus": "active"
+    },
+    {
+      "symbol": "NU",
+      "targetWeight": 0.16,
+      "maxWeight": 0.20,
+      "minWeight": 0.10,
+      "role": "Growth fintech LatAm",
+      "thesisStatus": "active"
+    }
+  ],
+  "rules": {
+    "deviationThreshold": 0.05,
+    "globalMaxSinglePosition": 0.30,
+    "reviewFrequencyMonths": 3,
+    "rebalanceFrequencyMonths": 6
+  },
+  "monthlyContribution": {
+    "total": 500,
+    "distribution": {
+      "MSFT": 150,
+      "META": 125,
+      "ADBE": 100,
+      "MELI": 75,
+      "NU": 50
+    }
+  },
+  "portfolioStartDate": "2026-07-02"
+}
